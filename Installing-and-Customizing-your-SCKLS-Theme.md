@@ -3,6 +3,7 @@ The **SCKLS Parent Theme** has a number of built-in customization options to hel
 
 ## Installation
 To install the theme, download the zipped theme folder from GitHub (https://github.com/InteractiveMechanics/SCKLS-Parent-Theme/archive/master.zip). Follow these instructions to install your theme in Omeka:
+
 1. Unzip the theme to its own folder.
 2. FTP into your web server (contact your network admin for help).
 3. Navigate to your Omeka installation's "Theme" directory. You should see a few default themes here, including Seasons, Default, etc.
